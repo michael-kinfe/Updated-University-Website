@@ -1,0 +1,81 @@
+
+    /* ================================================
+       CUSTOM CSS — only what Bootstrap can't do.
+       Everything else is handled by Bootstrap classes.
+       ================================================ */
+
+    :root {
+      --violet:     #57068C;
+      --violet-dk:  #330662;
+      --violet-lt:  #ab82c5;
+      --violet-pale:#eee6f3;
+    }
+
+    body { font-family: 'Montserrat', sans-serif; }
+
+    /* Navbar bottom accent line — Bootstrap can't do this */
+    .NAVBAR { border-bottom: 3px solid var(--violet); }
+
+    /* Active nav link underline indicator */
+    .nav-link.active-page { color: #fff !important; font-weight: 700; }
+    .nav-link.active-page::after {
+      content: "";
+      display: block;
+      height: 2px;
+      background: #fff;
+      margin-top: 2px;
+      border-radius: 2px;
+    }
+
+    /* Hero grid overlay texture */
+    .HERO {
+      background-color: var(--violet-dk);
+      background-image:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 80px),
+        repeating-linear-gradient(0deg,  rgba(255,255,255,0.03) 0 1px, transparent 1px 80px);
+    }
+
+    /* Stat cards inside hero */
+    .STAT-CARD {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 8px;
+    }
+
+    /* Program cards — dark header per card */
+    .PROGRAM-HEADER { background: var(--violet-dk); border-radius: 8px 8px 0 0; }
+    .PROGRAM-CARD   { border: 1px solid #dee2e6; border-radius: 8px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+    .PROGRAM-CARD:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(87,6,140,.15); }
+
+    /* Announcement strip left border */
+    .ANNOUNCEMENT { border-left: 4px solid var(--violet); background: var(--violet-pale); }
+
+    /* Sidebar sticky */
+    .SIDEBAR {
+      position: sticky;
+      top: 80px;
+      border-top: 3px solid var(--violet);
+    }
+    .SIDEBAR .list-group-item.active {
+      background-color: var(--violet-pale);
+      color: var(--violet);
+      border-color: var(--violet-pale);
+      font-weight: 600;
+    }
+    .SIDEBAR .list-group-item:hover { background: var(--violet-pale); color: var(--violet); }
+
+    /* Hero title accent colour */
+    .hero-accent { color: var(--violet-lt); }
+
+    /* Footer */
+    .FOOTER { background-color: #000; }
+
+    /* Section heading underline */
+    .section-heading::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 3px;
+      background: var(--violet);
+      margin-top: 10px;
+    }

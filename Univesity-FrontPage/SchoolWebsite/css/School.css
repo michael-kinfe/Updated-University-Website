@@ -1,0 +1,566 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "'Helvetica Neue', Arial, sans-serif";
+  font-size: 16px;
+  color: #1A1A1A;
+  background: white;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1, h2, h3, h4 {
+  font-family:"'Georgia', 'Times New Roman', serif";
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Header / Nav */
+.Header1 {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #57068C;
+  height: 72px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+.HeaderElements {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+}
+
+.HeaderLogo {
+  width: 100%;
+}
+
+.HeaderLinks ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.HeaderLinks ul li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: white;
+  padding: 10px 14px;
+}
+
+.HeaderLinks ul li a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.HeaderLinks ul li:first-child a {
+  font-family:"'Georgia', 'Times New Roman', serif";
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  padding-left: 0;
+  margin-right: 16px;
+}
+
+.HeaderLinks ul li a img {
+  display: none; /* hide broken image placeholders */
+}
+
+/* "All M&Ms" button in nav */
+a.All-button {
+  font-weight: bold;
+  padding: 8px 20px;
+}
+
+a.All-button:hover {
+  opacity: 0.9;
+  background: white  ;
+}
+
+
+.section1 {
+  background: #330662;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 10px 40px;
+}
+
+a.infobutton,a.Login {
+  color: white;
+  font-size: 13px;
+  font-family: "'Helvetica Neue', Arial, sans-serif";
+  font-weight: 500;
+  padding: 6px 16px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 4px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+a.infobutton:hover,a.Login:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.7);
+}
+
+.Search-button-img {
+  display: none; 
+}
+
+.Search-Button-Img {
+  background: white;
+  color: #57068C;
+  font-size: 13px;
+  font-family: "'Helvetica Neue', Arial, sans-serif";
+  font-weight: 700;
+  padding: 7px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.Search-Button-Img:hover {
+  opacity: 0.88;
+}
+
+.Search-Button-Img a {
+  color: #57068C;
+}
+
+.section2 {
+  background: #330662;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Main-Image {
+  width: 100%;
+  min-height: 700px;
+  background-image: url("photo_5_2026-06-16_11-33-44.jpg");
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.Main-Image::after {
+  content: 'M&M University';
+  position: absolute;
+  font-family:"'Georgia', 'Times New Roman', serif";
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 700;
+  color: rgba(255,255,255,0.70);
+  letter-spacing: -0.02em;
+  text-align: center;
+  pointer-events: none;  
+}
+
+
+.section3 {
+  background: white;
+  padding: 80px 40px;
+}
+
+.Section3-Text {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.Section3-Text h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: #330662;
+  margin-bottom: 24px;
+}
+
+.Section3-Text p {
+  font-size: 17px;
+  color: #555555;
+  margin-bottom: 20px;
+  line-height: 1.75;
+}
+
+
+button.BLACK {
+  background: #57068C;
+  color: white;
+  font-family: "'Helvetica Neue', Arial, sans-serif";
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 32px;
+  border: 2px solid #57068C;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 24px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button.BLACK:hover {
+  background: #330662;
+  border-color: #330662;
+}
+
+
+.section4 {
+  background: #F5F3F7;
+  padding: 72px 40px;
+}
+
+.Section4-Text {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.Section4-Text h2 {
+  font-size: 2em;
+  color: #330662;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 3px solid #57068C;
+}
+
+.previous-marquee{
+  background-image: url("photo_3_2026-06-17_22-29-18.jpg");
+  overflow: hidden;
+  margin-bottom: 36px;
+  background: white;
+  border-left: 4px solid #57068C;
+  border-radius: 4px;
+}
+
+/* .firstimg1,.secondndimg1,.thirdimg1,.forthimg1 {
+  min-width: 320px;
+  padding: 24px 28px;
+  border-right: 1px solid #DDDDDD;
+} */
+
+.firstimg1 h2,.secondndimg1 h2,.thirdimg1 h2,.forthimg1 h2 {
+  font-size: 1rem;
+  color: #57068C;
+  margin-bottom: 10px;
+}
+
+.firstimg1 p,.secondndimg1 p,.thirdimg1 p,.forthimg1 p {
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.6;
+}
+
+.Read-More-Links {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 8px;
+}
+
+.Read-More-Links hr {
+  border: none;
+  border-top: 1px solid #DDDDDD;
+}
+
+.Read-More-Links a {
+  font-size: 15px;
+  color: #57068C;
+  padding: 14px 4px;
+  display: block;
+}
+
+.Read-More-Links a:hover {
+  padding-left: 10px;
+  color: #330662;
+}
+
+.section5 {
+  display: grid;
+  grid-template-columns: 7fr 7fr;
+  min-height: 480px;
+}
+
+.container1,
+.container2 {
+  padding: 72px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container1 {
+  background-image: url("photo_7_2026-06-17_17-33-55.jpg"); background-color: purple ;
+  background-size: initial;
+  background-position: center;
+  color: white;
+}
+
+.container2 {
+  background-image: url("photo_4_2026-06-17_17-33-10.jpg");
+  background-size: initial;t
+  object-fit: cover;
+  background-position: top;
+}
+
+.container1 h2,
+.container2 h2 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  margin-bottom: 20px;
+  color: white;
+}
+
+.container1 h2 { color: white; }
+.container2 h2 { color: #330662; }
+
+.container1 p { color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+.container2 p { color: #555555; margin-bottom: 12px; }
+
+.container1 button.BLACK {
+  background: white;
+  color: #57068C;
+  border-color: white;
+  align-self: flex-start;
+}
+
+.container1 button.BLACK:hover {
+  background: #F5F3F7;
+}
+
+.container1-img,
+.container2-img {
+  display: none; 
+}
+.Marque-Img-text{
+  background-image: url("photo_4_2026-06-17_17-33-10.jpg");
+}
+
+.section7 {
+  background: white;
+  padding: 80px 40px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section7-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-content: start;
+}
+
+.section7-img > p {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #57068C;
+  margin-bottom: 8px;
+}
+
+.Computer-science,.Cybersecurity,.Software,.EthicalHacking {
+  background: #330662;
+  border-radius: 4px;
+  min-height: 160px;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px 16px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Computer-science:hover,.Cybersecurity:hover,.Software:hover,.EthicalHacking:hover {
+  box-shadow: 0 8px 24px rgba(87,6,140,0.25);
+}
+
+.Computer-science button.BLACK,.Cybersecurity button.BLACK,.Software button.BLACK,.EthicalHacking button.BLACK {
+  background: transparent;
+  border-color: rgba(255,255,255,0.7);
+  font-size: 11px;
+  padding: 8px 14px;
+  margin-top: 0;
+  color: white;
+}
+
+.Computer-science button.BLACK:hover,.Cybersecurity button.BLACK:hover,.Software button.BLACK:hover,.EthicalHacking button.BLACK:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.Section7-txt-button-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.Section7-txt-button-box p {
+  font-size: 17px;
+  color: #555555;
+  line-height: 1.75;
+}
+
+button.MoreInfo-WHITE {
+  background: transparent;
+  color: #57068C;
+  font-family: "'Helvetica Neue', Arial, sans-serif";
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 12px 32px;
+  border: 2px solid #57068C;
+  border-radius: 4px;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+button.MoreInfo-WHITE:hover {
+  background: #57068C;
+  color: white;
+}
+
+.Section7-txt-button-box button.BLACK {
+  margin-top: 0;
+  width: fit-content;
+}
+
+/*  Footer  */
+footer {
+  background: #330662;
+  color: white;
+  padding: 56px 40px 32px;
+}
+
+.Footer-Container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+.Description p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: rgba(255,255,255,0.75);
+}
+
+.Social-Media-Icons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .Social-Media-Icons a img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1);
+  transition: opacity 0.2s ease;
+}
+
+.Social-Media-Icons a:hover img {
+  opacity: 0.7;
+} */
+
+.Footer-Links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Footer-Links a {
+  color: rgba(255,255,255,0.75);
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.Footer-Links a:hover {
+  color: white;
+}
+
+/*  responsive  */
+@media (max-width: 900px) {
+  .section5 {
+    grid-template-columns: 1fr;
+  }
+
+  .section7 {
+    grid-template-columns: 1fr;
+    padding: 56px 24px;
+  }
+
+  .Footer-Container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .section3,
+  .section4 {
+    padding: 56px 24px;
+  }
+
+  .container1,
+  .container2 {
+    padding: 56px 32px;
+  }
+}
+
+@media (max-width: 640px) {
+  .HeaderLinks ul {
+    gap: 2px;
+  }
+
+  .HeaderLinks ul li a {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .section1 {
+    padding: 8px 16px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .section7-img {
+    grid-template-columns: 1fr;
+  }
+}
+/* .Software {
+  background-image: url("image copy 2.png");  
+}  
+.EthicalHacking{
+  background-image: url("image copy 5.png");
+}
+.Cybersecurity{
+  background-image: url("image copy 4.png"); align-items: center;
+}
+.Computer-science{
+  background-image: url("image copy 3.png");
+} */
